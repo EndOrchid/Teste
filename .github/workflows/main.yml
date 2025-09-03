@@ -1,0 +1,124 @@
+\documentclass[a4paper, 12pt]{article}
+\usepackage{fontspec} \setmainfont{Times New Roman}
+\usepackage{geometry} \geometry{lmargin=3cm, rmargin=2cm, tmargin=3cm, bmargin=2cm}
+\usepackage{setspace} \onehalfspacing
+\usepackage{fancyhdr} 
+\pagestyle{fancy}{} 
+\fancyhf{} 
+\renewcommand{\headrulewidth}{0pt}
+\rhead{\footnotesize{\thepage}}
+\usepackage[portuguese]{babel}
+\usepackage{sectsty} 
+\sectionfont{\normalsize\selectfont}
+\subsectionfont{\normalsize\selectfont}
+\usepackage{indentfirst}
+\usepackage{url}
+\usepackage{cite}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{caption}
+\captionsetup{labelsep=endash}
+\captionsetup{labelfont=bf}
+\captionsetup{font=footnotesize}
+\setlength\abovecaptionskip{6pt}
+\usepackage{array}
+\usepackage{colortbl}
+\usepackage{multirow}
+\usepackage[colorlinks,urlcolor=black,filecolor=black,citecolor=black,linkcolor=black]{hyperref}
+
+\usepackage{lipsum}  
+
+
+%######################################################
+\begin{document}
+%######################################################
+
+%======================= Sumário =======================
+\newpage
+\renewcommand*\contentsname{\centering{\textbf{SUMÁRIO}}}
+\tableofcontents
+\thispagestyle{empty}
+
+%-------------------------------------------------------
+
+
+%======================= Seções =======================
+
+\newpage
+\section{INTRODUÇÃO}
+
+A ergonomia ambiental estuda os fatores ambientais que impactam a saúde, o conforto e o desempenho humano no trabalho e no cotidiano. Entre os aspectos analisados, a qualidade do ar e a exposição à radiação não ionizante desempenham um papel fundamental na ergonomia de ambientes tanto internos, quanto externos.
+
+Na aula, foram discutidos alguns dos principais poluentes atmosféricos e suas implicações na saúde humana, além dos métodos de monitoramento da qualidade do ar. Foi também abordado o conceito de radiação não ionizante, uma especialidade do prof. Dr. Luiz Bueno, suas fontes e os possíveis efeitos da exposição prolongada. A compreensão desses fatores faz-se essencial para o desenvolvimento de estratégias eficazes de controle e mitigação de riscos ambientais.
+
+
+
+
+
+%-------------------------------------------------------
+\section{QUALIDADE DO AR}
+
+Os conceitos relacionados à qualidade do ar incluem o material particulado e os gases de efeito estufa, ambos com impactos significativos na saúde e no meio ambiente. O material particulado (PM10 e PM2,5) são pequenas partículas suspensas no ar que podem atingir diferentes partes do sistema respiratório, causando inflamações e doenças pulmonares. Já os gases de efeito estufa (GEE), como $CO_2$, $CH_4$ e $N_2O$, contribuem para o aquecimento global ao reter calor na atmosfera, intensificando mudanças climáticas e impactos ambientais.
+
+
+
+\subsection{Em Ambientes Internos}
+
+A qualidade do ar em espaços fechados pode ser afetada por diversas fontes de poluição, como materiais de construção, sistemas de ar condicionado e atividades humanas diárias. Esses elementos podem liberar partículas e compostos químicos que comprometem a saúde respiratória e o bem-estar dos ocupantes.
+
+A ventilação inadequada nesses ambientes pode resultar na Síndrome dos Edifícios Doentes (SED), um conjunto de sintomas que inclui fadiga, dores de cabeça, irritação respiratória e dificuldades de concentração, e esse problema é agravado quando não há renovação do ar, permitindo o acúmulo de poluentes internos.
+
+
+\subsection{Em Meio Urbano}
+
+Nos centros urbanos, a qualidade do ar é comprometida por emissões veiculares, atividades industriais e queimadas, que liberam grandes quantidades de poluentes na atmosfera, onde esses contaminantes podem agravar doenças respiratórias e cardiovasculares, além de reduzir a visibilidade e afetar a qualidade de vida da população.
+
+A dispersão dos poluentes no ar depende de fatores meteorológicos e da topografia local. Condições como temperatura, umidade, ventos e relevo podem influenciar a concentração de contaminantes em determinadas áreas, tornando algumas regiões mais suscetíveis à poluição do ar.
+
+Para garantir padrões adequados de qualidade do ar, organismos como a Organização Mundial da Saúde (OMS), ANVISA, CONAMA e ABNT estabelecem diretrizes e limites aceitáveis de poluentes, promovendo o monitoramento contínuo e a implementação de medidas para controle da poluição atmosférica.
+
+
+\subsection{Métodos de Avaliação}
+
+A qualidade do ar pode ser monitorada por meio de diferentes métodos e tecnologias, o monitoramento fixo, por exemplo,  utiliza sensores que medem em tempo real a concentração de poluentes na atmosfera, permitindo uma análise contínua da qualidade do ar em regiões específicas. Outra abordagem envolve a simulação computacional, com modelos como AERMOD e CALPUFF, que permitem prever a dispersão e o impacto dos poluentes em diferentes cenários ambientais, auxiliando na tomada de decisões e na formulação de políticas públicas de controle da poluição.
+
+Os inventários de emissões são outra estratégia importante, pois identificam as principais fontes poluidoras e quantificam a emissão de gases e partículas em diferentes setores, como o transporte e a indústria, ajudando na formulação de estratégias de mitigação da poluição. Ainda, o sensoriamento remoto, por meio de satélites, permite o monitoramento da qualidade do ar em grande escala. Essa tecnologia fornece dados globais sobre a distribuição de poluentes e auxilia no estudo dos impactos ambientais e climáticos da poluição atmosférica.
+
+
+%-------------------------------------------------------
+\section{RADIAÇÃO NÃO IONIZANTE}
+
+A radiação não ionizante (RNI) compreende diversas formas de ondas eletromagnéticas, incluindo ondas de rádio, micro-ondas, radiação infravermelha, luz visível e radiação ultravioleta (UV), e embora essa radiação não tenha energia suficiente para ionizar átomos e moléculas, sua interação com tecidos vivos pode gerar efeitos biológicos e impactos na saúde humana.
+
+Conforme destacado pelo professor, a RNI é uma preocupação crescente, principalmente desde a pandemia, com o crescimento da cultura e \textit{Home Office}. Mesmo que não exista ainda estudos comprovando que a radiação de extrema baixa frequência afete negativamente a saúde humana de forma extremamente prejudicial, a conscientização neste assunto é de grande importância.
+
+
+\subsection{Fontes de Exposição}
+
+A exposição à RNI ocorre tanto em ambientes internos quanto externos. No ambiente interno, as redes elétricas, aparelhos eletrônicos e conexões Wi-Fi são fontes comuns de radiação eletromagnética. Já em áreas urbanas, a exposição pode ser intensificada pela presença de linhas de transmissão de energia, antenas de telecomunicação e estações de rádio e TV, que emitem ondas eletromagnéticas de diferentes frequências.
+
+
+\subsection{Efeitos na Saúde}
+
+A exposição prolongada à radiação não ionizante pode estar associada a sintomas como fadiga, cefaleia, distúrbios do sono e possíveis efeitos neurológicos. Estudos indicam que a exposição contínua a campos eletromagnéticos pode influenciar a atividade celular e provocar alterações no funcionamento do organismo.
+
+A Agência Internacional de Pesquisa sobre o Câncer (IARC/OMS) classificou os campos magnéticos de baixa frequência como "possivelmente carcinogênicos", apontando para uma possível relação entre essa exposição e o desenvolvimento de certos tipos de câncer, como a leucemia infantil. A exposição a RNI pode interferir até na produção de melatonina, hormônio responsável pela regulação do sono e por diversas funções metabólicas no corpo humano.
+
+
+\subsection{Regulamentação e Controle}
+
+Para garantir a segurança da exposição a campos eletromagnéticos, a ICNIRP (International Commission on Non-Ionizing Radiation Protection) estabelece limites recomendados para diferentes frequências de radiação, e suas diretrizes orientam normas de segurança para minimizar riscos associados à exposição prolongada.
+
+O monitoramento da radiação não ionizante é realizado por meio de medidores de intensidade de campo eletromagnético, que avaliam os níveis de exposição em diferentes ambientes, auxiliando na implementação de medidas de controle e na adequação de sistemas tecnológicos para garantir a segurança da população.
+
+
+%-------------------------------------------------------
+\section{CONCLUSÃO}
+
+A qualidade do ar e a radiação não ionizante são fatores ambientais relevantes para a ergonomia e saúde ocupacional. O conhecimento sobre fontes, impactos e métodos de controle desses elementos permite a adoção de medidas preventivas para minimizar riscos e garantir ambientes mais saudáveis e produtivos.
+
+
+
+%-------------------------------------------------------
+\end{document}
